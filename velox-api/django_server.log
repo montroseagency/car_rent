@@ -1,0 +1,339 @@
+Watching for file changes with StatReloader
+C:\Users\Admin\car_rent\velox-api\chat\serializers.py changed, reloading.
+Performing system checks...
+
+System check identified no issues (0 silenced).
+June 12, 2026 - 16:29:12
+Django version 5.2.14, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/
+Watching for file changes with StatReloader
+C:\Users\Admin\car_rent\velox-api\accounts\models.py changed, reloading.
+Performing system checks...
+
+System check identified no issues (0 silenced).
+June 12, 2026 - 17:15:47
+Django version 5.2.14, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/
+Watching for file changes with StatReloader
+C:\Users\Admin\car_rent\velox-api\accounts\serializers.py changed, reloading.
+Performing system checks...
+
+System check identified no issues (0 silenced).
+
+You have 1 unapplied migration(s). Your project may not work properly until you apply the migrations for app(s): accounts.
+Run 'python manage.py migrate' to apply them.
+June 12, 2026 - 17:20:30
+Django version 5.2.14, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a productioC:\Users\Admin\car_rent\velox-api\accounts\serializers.py changed, reloading.
+Performing system checks...
+
+System check identified no Watching for file changes with StatReloader
+C:\Users\Admin\car_rent\velox-api\accounts\views.py changed, reloading.
+Performing system checks...
+
+System check identified no issues (0 silenced).
+
+You have 1 unapplied migration(s). Your project may not work properly until you apply the migrations for app(s): accounts.
+Run 'python manage.py migrate' to apply them.
+June 12, 2026 - 17:20:43
+Django version 5.2.14, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGIC:\Users\Admin\car_rent\velox-api\accounts\views.py changed, reloading.
+Performing system checks...
+
+System check identified no Watching for file changes with StatReloader
+C:\Users\Admin\car_rent\velox-api\accounts\views.py changed, reloading.
+Performing system checks...
+
+System check identified no issues (0 silenced).
+
+You have 1 unapplied migration(s). Your project may not work properly until you apply the migrations for app(s): accounts.
+Run 'python manage.py migrate' to apply them.
+June 12, 2026 - 17:20:53
+Django version 5.2.14, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGIC:\Users\Admin\car_rent\velox-api\accounts\views.py changed, reloading.
+Performing system checks...
+
+System check identified no Watching for file changes with StatReloader
+C:\Users\Admin\car_rent\velox-api\accounts\views.py changed, reloading.
+Performing system checks...
+
+System check identified no issues (0 silenced).
+
+You have 1 unapplied migration(s). Your project may not work properly until you apply the migrations for app(s): accounts.
+Run 'python manage.py migrate' to apply them.
+June 12, 2026 - 17:21:00
+Django version 5.2.14, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/
+Watching for file changes with StatReloader
+C:\Users\Admin\car_rent\velox-api\accounts\urls.py changed, reloading.
+Performing system checks...
+
+System check identified no issues (0 silenced).
+
+You have 1 unapplied migration(s). Your project may not work properly until you apply the migrations for app(s): accounts.
+Run 'python manage.py migrate' to apply them.
+June 12, 2026 - 17:21:14
+Django version 5.2.14, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI C:\Users\Admin\car_rent\velox-api\accounts\urls.py changed, reloading.
+Performing system checks...
+
+System check identified no Watching for file changes with StatReloader
+C:\Users\Admin\car_rent\velox-api\bookings\views.py changed, reloading.
+Performing system checks...
+
+System check identified no issues (0 silenced).
+
+You have 1 unapplied migration(s). Your project may not work properly until you apply the migrations for app(s): accounts.
+Run 'python manage.py migrate' to apply them.
+June 12, 2026 - 17:21:22
+Django version 5.2.14, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/
+Watching for file changes with StatReloader
+C:\Users\Admin\car_rent\velox-api\config\settings.py changed, reloading.
+Performing system checks...
+
+System check identified no issues (0 silenced).
+June 12, 2026 - 17:26:52
+Django version 5.2.14, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/
+Watching for file changes with StatReloader
+C:\Users\Admin\car_rent\velox-api\accounts\serializers.py changed, reloading.
+Performing system checks...
+
+System check identified no issues (0 silenced).
+June 12, 2026 - 17:27:15
+Django version 5.2.14, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/
+Watching for file changes with StatReloader
+C:\Users\Admin\car_rent\velox-api\bookings\serializers.py changed, reloading.
+Performing system checks...
+
+System check identified no issues (0 silenced).
+June 12, 2026 - 18:02:14
+Django version 5.2.14, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/
+Watching for file changes with StatReloader
+C:\Users\Admin\car_rent\velox-api\analytics\views.py changed, reloading.
+Performing system checks...
+
+System check identified no issues (0 silenced).
+June 12, 2026 - 18:02:25
+Django version 5.2.14, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/
+Watching for file changes with StatReloader
+C:\Users\Admin\car_rent\velox-api\analytics\views.py changed, reloading.
+Performing system checks...
+
+System check identified no issues (0 silenced).
+June 12, 2026 - 18:12:21
+Django version 5.2.14, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/
+Watching for file changes with StatReloader
+C:\Users\Admin\car_rent\velox-api\fleet\views.py changed, reloading.
+Performing system checks...
+
+System check identified no issues (0 silenced).
+June 12, 2026 - 18:21:16
+Django version 5.2.14, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/
+Watching for file changes with StatReloader
+C:\Users\Admin\car_rent\velox-api\fleet\serializers.py changed, reloading.
+Performing system checks...
+
+System check identified no issues (0 silenced).
+June 12, 2026 - 18:29:30
+Django version 5.2.14, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/
+Watching for file changes with StatReloader
+C:\Users\Admin\car_rent\velox-api\fleet\serializers.py changed, reloading.
+Performing system checks...
+
+System check identified no issues (0 silenced).
+June 12, 2026 - 18:29:39
+Django version 5.2.14, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/
+Watching for file changes with StatReloader
+43e-4b0e-9bcf-46e7ea048f87/reviews/ HTTP/1.1" 200 52
+[12/Jun/2026 17:33:19] "GET /api/v1/auth/me/ HTTP/1.1" 200 429
+[12/Jun/2026 17:33:19] "GET /api/v1/bookings/?car=3dd88eca-143e-4b0e-9bcf-46e7ea048f87&page_size=200 HTTP/1.1" 200 1205
+[12/Jun/2026 17:33:19] "GET /api/v1/cars/3dd88eca-143e-4b0e-9bcf-46e7ea048f87/reviews/ HTTP/1.1" 200 52
+[12/Jun/2026 17:33:19,292] - Broken pipe from ('127.0.0.1', 60245)
+[12/Jun/2026 17:59:16] "OPTIONS /api/v1/auth/me/ HTTP/1.1" 200 0
+Unauthorized: /api/v1/auth/me/
+[12/Jun/2026 17:59:16] "OPTIONS /api/v1/auth/me/ HTTP/1.1" 200 0
+[12/Jun/2026 17:59:16] "GET /api/v1/auth/me/ HTTP/1.1" 401 172
+Unauthorized: /api/v1/auth/me/
+[12/Jun/2026 17:59:17] "GET /api/v1/auth/me/ HTTP/1.1" 401 172
+[12/Jun/2026 17:59:17] "OPTIONS /api/v1/auth/refresh/ HTTP/1.1" 200 0
+[12/Jun/2026 17:59:17] "POST /api/v1/auth/refresh/ HTTP/1.1" 200 582
+[12/Jun/2026 17:59:17] "POST /api/v1/auth/refresh/ HTTP/1.1" 200 582
+[12/Jun/2026 17:59:17] "GET /api/v1/auth/me/ HTTP/1.1" 200 429
+[12/Jun/2026 17:59:17] "GET /api/v1/auth/me/ HTTP/1.1" 200 429
+C:\Users\Admin\car_rent\velox-api\accounts\serializers.py changed, reloading.
+Performing system checks...
+
+System check identified no issues (0 silenced).
+June 12, 2026 - 17:27:15
+Django version 5.2.14, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/
+Watching for file changes with StatReloader
+C:\Users\Admin\car_rent\velox-api\bookings\serializers.py changed, reloading.
+Performing system checks...
+
+System check identified no issues (0 silenced).
+June 12, 2026 - 18:02:14
+Django version 5.2.14, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/
+Watching for file changes with StatReloader
+C:\Users\Admin\car_rent\velox-api\analytics\views.py changed, reloading.
+Performing system checks...
+
+System check identified no issues (0 silenced).
+June 12, 2026 - 18:02:25
+Django version 5.2.14, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/
+Watching for file changes with StatReloader
+[12/Jun/2026 18:15:54] "OPTIONS /api/v1/auth/login/ HTTP/1.1" 200 0
+[12/Jun/2026 18:15:57] "POST /api/v1/auth/login/ HTTP/1.1" 200 582
+[12/Jun/2026 18:15:57] "GET /api/v1/auth/me/ HTTP/1.1" 200 429
+[12/Jun/2026 18:15:57] "OPTIONS /api/v1/analytics/revenue/?period=daily&days=30 HTTP/1.1" 200 0
+[12/Jun/2026 18:15:57] "OPTIONS /api/v1/bookings/?ordering=-created_at&page_size=5 HTTP/1.1" 200 0
+[12/Jun/2026 18:15:57] "OPTIONS /api/v1/analytics/overview/ HTTP/1.1" 200 0
+[12/Jun/2026 18:15:58] "GET /api/v1/analytics/revenue/?period=daily&days=30 HTTP/1.1" 200 789
+[12/Jun/2026 18:15:58] "GET /api/v1/analytics/overview/ HTTP/1.1" 200 308
+[12/Jun/2026 18:15:58] "GET /api/v1/bookings/?ordering=-created_at&page_size=5 HTTP/1.1" 200 25862
+[12/Jun/2026 18:16:04] "OPTIONS /api/v1/chat/rooms/ HTTP/1.1" 200 0
+[12/Jun/2026 18:16:04] "GET /api/v1/auth/me/ HTTP/1.1" 200 429
+[12/Jun/2026 18:16:04] "GET /api/v1/auth/me/ HTTP/1.1" 200 429
+[12/Jun/2026 18:16:04] "GET /api/v1/chat/rooms/ HTTP/1.1" 200 5502
+[12/Jun/2026 18:16:04] "OPTIONS /api/v1/chat/rooms/07db1f51-4dc1-437b-ae85-05bda266cc8b/messages/?page=1 HTTP/1.1" 200 0
+[12/Jun/2026 18:16:04] "OPTIONS /api/v1/chat/rooms/07db1f51-4dc1-437b-ae85-05bda266cc8b/read/ HTTP/1.1" 200 0
+[12/Jun/2026 18:16:04] "POST /api/v1/chat/rooms/07db1f51-4dc1-437b-ae85-05bda266cc8b/read/ HTTP/1.1" 200 17
+[12/Jun/2026 18:16:04] "GET /api/v1/chat/rooms/07db1f51-4dc1-437b-ae85-05bda266cc8b/messages/?page=1 HTTP/1.1" 200 400
+[12/Jun/2026 18:16:04] "GET /api/v1/chat/rooms/ HTTP/1.1" 200 5501
+[12/Jun/2026 18:16:07] "GET /api/v1/chat/rooms/07db1f51-4dc1-437b-ae85-05bda266cc8b/messages/?page=1 HTTP/1.1" 200 400
+[12/Jun/2026 18:16:10] "GET /api/v1/chat/rooms/ HTTP/1.1" 200 5501
+[12/Jun/2026 18:16:10] "GET /api/v1/chat/rooms/07db1f51-4dc1-437b-ae85-05bda266cc8b/messages/?page=1 HTTP/1.1" 200 400
+[12/Jun/2026 18:16:11] "OPTIONS /api/v1/cars/?page_size=100 HTTP/1.1" 200 0
+[12/Jun/2026 18:16:11] "GET /api/v1/cars/?page_size=100 HTTP/1.1" 200 6791
+[12/Jun/2026 18:16:17] "GET /api/v1/bookings/?ordering=-created_at&page_size=100 HTTP/1.1" 200 25864
+C:\Users\Admin\car_rent\velox-api\analytics\views.py changed, reloading.
+Performing system checks...
+
+System check identified no issues (0 silenced).
+June 12, 2026 - 18:12:20
+Django version 5.2.14, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/
+Watching for file changes with StatReloader
+C:\Users\Admin\car_rent\velox-api\fleet\views.py changed, reloading.
+Performing system checks...
+
+System check identified no issues (0 silenced).
+June 12, 2026 - 18:21:16
+Django version 5.2.14, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/
+Watching for file changes with StatReloader
+C:\Users\Admin\car_rent\velox-api\fleet\serializers.py changed, reloading.
+Performing system checks...
+
+System check identified no issues (0 silenced).
+June 12, 2026 - 18:29:29
+Django version 5.2.14, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/
+Watching for file changes with StatReloader
+C:\Users\Admin\car_rent\velox-api\fleet\serializers.py changed, reloading.
+Performing system checks...
+
+System check identified no issues (0 silenced).
+June 12, 2026 - 18:29:39
+Django version 5.2.14, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/
+Watching for file changes with StatReloader
